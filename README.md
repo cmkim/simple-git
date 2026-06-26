@@ -1,5 +1,7 @@
 # Git 살펴보기
 
+<br>
+
 ## 로컬 저장소와 리모트 저장소
 ```mermaid
 flowchart LR
@@ -19,6 +21,8 @@ GitHub 서버의 변경 이력을 가져와 내 로컬 저장소에 반영한다
 ### git push : 파일 업로드
 내 작업물을 GitHub 서버에 업로드한다.
 
+<br>
+
 ## 커밋 작성
 ```mermaid
 flowchart LR
@@ -34,3 +38,12 @@ flowchart LR
 
 ### git commit : 커밋 생성
 준비 영역의 변경 내용을 커밋으로 만든다.
+
+<br>
+
+## 일상적인 작업 흐름
+1. 팀원의 최신 작업물을 다운로드 : git pull
+0. 내 작업 디렉토리의 파일을 수정
+0. 커밋에 포함할 변경 내용을 선별 : git add
+0. 커밋 메시지를 포함하여 커밋 작성 : git commit
+0. 내 작업물을 GitHub 서버에 업로드 : git push
